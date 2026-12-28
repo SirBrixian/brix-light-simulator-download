@@ -1,0 +1,29 @@
+BRIX Light Simulator 1.5
+Made by Nicolai Brix, Brix Visual Studio, Denmark. https://brixvisual.dk/workflow
+The app comes with no warranty. The light is calculated, not measured.
+Not made or endorsed by Sony, Laowa, Nanlux, Nanlite or the Blender Foundation. The names belong to their owners.
+
+RENDER ENGINE
+The files motor.py, scene.py and mat.py run inside Blender.
+Copyright (C) 2026 Nicolai Brix. Licence: GNU General Public License, version 3 or later.
+You may use, change and share them under that licence.
+You find them here: BRIX Light Simulator.app/Contents/Resources/kode
+
+BLENDER
+The app contains Blender 5.2.5 LTS, unchanged. Copyright (C) Blender Foundation.
+Licence: GNU General Public License, version 3 or later.
+Source code: https://download.blender.org/source/blender-5.2.5.tar.xz
+The full licence text, and the licences for the libraries in Blender, are here:
+BRIX Light Simulator.app/Contents/Resources/Blender.app/Contents/Resources/text/license/license.md
+
+MPFB
+One texture (sss.png) is from MPFB 2.0.18 by Joel Palmius.
+Licence: GNU General Public License, version 3 or later. https://extensions.blender.org/add-ons/mpfb/
+
+THE PERSON
+Body, eyes, hair, teeth and shoes: MakeHuman Community. Licence: CC0.
+Skin: jartur69. Shirt: namuhekam. Trousers: MargaretToigo. Licence: CC0.
+http://www.makehumancommunity.org
+
+THE WAREHOUSE
+HDRI "Empty Warehouse 01" from Poly Haven. Licence: CC0. https://polyhaven.com
